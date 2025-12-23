@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explorador de APIs HTML5</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>
+            <svg class="icon-xl" viewBox="0 0 24 24">
+                <path d="M12 2l9 5v10l-9 5-9-5V7l9-5z"/>
+            </svg>
+            Explorador de APIs HTML5
+        </h1>
+        <p>Demostraciones interactivas de APIs modernas</p>
+    </header>
+
+    <div class="apis-grid">
+
+        <!-- Geolocation -->
+        <div class="api-card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                Geolocation API
+            </h2>
+            <button id="getLocation">Obtener ubicación</button>
+            <div id="locationResult" class="result"></div>
+        </div>
+
+        <!-- LocalStorage -->
+        <div class="api-card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="18" height="18"/>
+                </svg>
+                LocalStorage API
+            </h2>
+            <input type="text" id="storageInput" placeholder="Escribe algo...">
+            <div class="btn-group">
+                <button id="saveStorage">Guardar</button>
+                <button id="loadStorage">Cargar</button>
+                <button id="clearStorage" class="btn-outline">Limpiar</button>
+            </div>
+            <div id="storageResult" class="result"></div>
+        </div>
+
+        <!-- Fetch -->
+        <div class="api-card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M3 12h18M12 3v18"/>
+                </svg>
+                Fetch API
+            </h2>
+            <button id="fetchData">Cargar datos</button>
+            <div id="fetchResult" class="result"></div>
+        </div>
+
+        <!-- Canvas -->
+        <div class="api-card canvas-card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <rect x="3" y="3" width="18" height="18"/>
+                </svg>
+                Canvas API
+            </h2>
+            <canvas id="myCanvas" width="400" height="200"></canvas>
+            <div class="canvas-controls">
+                <button id="drawRect">Rectángulo</button>
+                <button id="drawCircle">Círculo</button>
+                <button id="clearCanvas" class="btn-outline">Limpiar</button>
+            </div>
+        </div>
+
+        <!-- Drag & Drop -->
+        <div class="api-card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M4 9h16M4 15h16"/>
+                </svg>
+                Drag & Drop API
+            </h2>
+
+            <div class="drop-zones">
+                <div class="zone" id="zone1">
+                    <div class="draggable" draggable="true">Item 1</div>
+                    <div class="draggable" draggable="true">Item 2</div>
+                    <div class="draggable" draggable="true">Item 3</div>
+                </div>
+                <div class="zone" id="zone2">
+                    <p>Arrastra aquí</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Notifications -->
+        <div class="api-card">
+            <h2>
+                <svg class="icon" viewBox="0 0 24 24">
+                    <path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 7h18s-3 0-3-7z"/>
+                    <circle cx="12" cy="20" r="1.5"/>
+                </svg>
+                Notification API
+            </h2>
+            <button id="requestNotification">Solicitar permiso</button>
+            <button id="showNotification" disabled>Mostrar notificación</button>
+            <div id="notificationResult" class="result"></div>
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
